@@ -256,6 +256,7 @@
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/Kali-Prem/Leetcode-Practice/tree/main/Java/Medium/0022-generate-parentheses/) | Medium |
 | [0242-valid-anagram](https://github.com/Kali-Prem/Leetcode-Practice/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/Kali-Prem/Leetcode-Practice/tree/main/0257-binary-tree-paths/) | Easy |
 | [0344-reverse-string](https://github.com/Kali-Prem/Leetcode-Practice/tree/master/0344-reverse-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/Kali-Prem/Leetcode-Practice/tree/master/2351-first-letter-to-appear-twice) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/Kali-Prem/Leetcode-Practice/tree/main/3746-minimum-string-length-after-balanced-removals/) | Medium |
@@ -432,6 +433,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/Kali-Prem/Leetcode-Practice/tree/main/Java/Medium/0022-generate-parentheses/) | Medium |
+| [0257-binary-tree-paths](https://github.com/Kali-Prem/Leetcode-Practice/tree/main/0257-binary-tree-paths/) | Easy |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -457,4 +459,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Kali-Prem/Leetcode-Practice/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0257-binary-tree-paths](https://github.com/Kali-Prem/Leetcode-Practice/tree/main/0257-binary-tree-paths/) | Easy |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0257-binary-tree-paths](https://github.com/Kali-Prem/Leetcode-Practice/tree/main/0257-binary-tree-paths/) | Easy |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0257-binary-tree-paths](https://github.com/Kali-Prem/Leetcode-Practice/tree/main/0257-binary-tree-paths/) | Easy |
 <!---LeetCode Topics End-->
