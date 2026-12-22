@@ -10,14 +10,26 @@
  */
 class Solution {
     public ListNode reverseList(ListNode head) {
-        ListNode curr = head;
         ListNode prev = null;
-        while(curr != null){
-            ListNode forward = curr.next;
-            curr.next = prev;
-            prev = curr;
-            curr = forward;
+        ListNode curr = head;
+        ListNode ans = solve(prev,curr);
+        return ans;
+    }
+    public ListNode solve(ListNode prev, ListNode curr){
+        // Base case - ye sirf last me ek baar run hoga 
+        if(curr == null){
+            return prev;
         }
-        return prev;
+
+        // 1 case hum solve krenge banki recursion krega
+        ListNode forward = curr.next;
+        curr.next = prev;
+        prev = curr;
+        curr = forward;
+
+        // recursive code
+        ListNode ans = solve(prev,curr);
+        return ans;
+
     }
 }
