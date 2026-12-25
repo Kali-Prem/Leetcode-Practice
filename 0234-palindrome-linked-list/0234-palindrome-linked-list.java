@@ -10,7 +10,7 @@
  */
 class Solution {
     public boolean isPalindrome(ListNode head) {
-        Stack<Integer> helper = new Stack<>();
+        Deque<Integer> helper = new ArrayDeque<>();
         ListNode temp = head;
         while(temp != null){
             helper.push(temp.val);
@@ -22,5 +22,6 @@ class Solution {
             temp = temp.next;
         }
         return true;
+
     }
 }
